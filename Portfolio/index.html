@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./script.js"></script>
+</head>
+<body>
+  <nav id="home">
+    <div class="profile_name">
+      Durgesh Jha
+      <div class="contact_info">jhadurgesh1668@gmail.com</div>
+      <div class="contact_info">+91 7461047245</div>
+    </div>
+    <div class="topdiv">
+      <a class="topmenu" href="#about-me">About Me</a>
+      <a class="topmenu" href="#skills">Skills</a>
+      <a class="topmenu" href="#projects">Projects</a>
+      <a class="topmenu" href="#recommendations">Recommendations</a>
+    </div>
+  </nav>
+
+  <section id="about-me" class="container">
+    <div>
+      <img src="My photo.png" class="profile_image" alt="Profile">
+    </div>
+    <div>
+      <h1>Hi, I'm Durgesh Jha!</h1>
+      <p>I am a web developer building accessible, responsive applications with HTML, CSS, and JavaScript.</p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="all_skills">
+      <div class="skill"><img src="html_finalprojimages/html5.png" alt="HTML5"><h6>HTML</h6><p>Work on HTML5</p></div>
+      <div class="skill"><img src="html_finalprojimages/CSS3.png" alt="CSS3"><h6>CSS</h6><p>Work with CSS3</p></div>
+      <div class="skill"><img src="html_finalprojimages/js.jpeg" alt="JavaScript"><h6>JavaScript</h6><p>Use javaScript in projects.</p></div>
+      <div class="skill"><img src="html_finalprojimages/react.png" alt="React"><h6>React</h6><p>learning.</p></div>
+      <div class="skill"><img src="html_finalprojimages/node.png" alt="Node.js"><h6>Node.js</h6><p>learning.</p></div>
+    </div>
+  </section>
+
+  <section class="projects" id="projects">
+    <h2>Projects</h2>
+    <div class="project-card">
+      <h3>Interest Calculator</h3>
+      <ul><li>Built an interactive calculator using HTML, CSS, and JavaScript.</li></ul>
+    </div>
+  </section>
+
+  <section id="recommendations">
+    <h2>Recommendations</h2>
+    <div class="all_recommendations" id="all_recommendations">
+      <div class="recommendation"><span>&#8220;</span>Consistent, thorough, and quick to debug UI issues.<span>&#8221;</span></div>
+      <div class="recommendation"><span>&#8220;</span>Turns requirements into clean, maintainable components.<span>&#8221;</span></div>
+      <div class="recommendation"><span>&#8220;</span>Reliable teammate across frontend deliverables.<span>&#8221;</span></div>
+    </div>
+  </section>
+
+  <section>
+    <fieldset>
+      <legend>Leave a Recommendation</legend>
+      <input type="text" id="new_recommendation" placeholder="Message"><br>
+      <button id="recommend_btn" onclick="addRecommendation()">Submit</button>
+    </fieldset>
+  </section>
+
+  <div class="iconbutton">
+    <a href="#home" aria-label="Home">
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="white" width="63px">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M15 11.25l-3-3m0 0l-3 3m3-3v7.5M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+      </svg>
+    </a>
+  </div>
+
+  <div class="popup" id="popup">
+    <h3>Thanks for leaving a recommendation!</h3>
+    <button onclick="showPopup(false)">Ok</button>
+  </div>
+</body>
+</html> 
