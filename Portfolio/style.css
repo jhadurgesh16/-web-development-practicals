@@ -1,9 +1,0 @@
-html { scroll-behavior: smooth; }
-body { margin: 0; font-family: Arial, sans-serif; background: #f2f6fc; text-align: center; }
-nav { position: sticky; top: 0; background: #1e3a8a; padding: 14px; }
-nav a { color: white; text-decoration: none; margin: 0 10px; }
-nav a:hover { color: #facc15; }
-section { max-width: 600px; margin: 20px auto; padding: 20px; background: white; border-radius: 10px; }
-img { width: 160px; height: 160px; object-fit: cover; border-radius: 50%; }
-ul { list-style: none; padding: 0; }
-button { padding: 10px 20px; background: #1e3a8a; color: white; border: none; border-radius: 6px; cursor: pointer; }
